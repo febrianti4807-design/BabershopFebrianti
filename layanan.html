@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan | BARBERSPACE</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">B</span>
+            BARBER<span class="brand-light">SPACE</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Buka navigasi">☰</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Beranda</a>
+            <a class="active" href="layanan.html">Layanan</a>
+            <a href="booking.html">Booking</a>
+            <a class="nav-cta" href="booking.html">Booking Sekarang ↗</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div class="container">
+            <p class="eyebrow">BARBERSPACE / OUR SERVICES</p>
+            <h1>Layanan <em>Terbaik Kami.</em></h1>
+            <p>Pilih layanan grooming yang sesuai dengan kebutuhanmu.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="hair">Rambut</button>
+                <button class="filter-btn" data-filter="face">Wajah</button>
+                <button class="filter-btn" data-filter="care">Perawatan</button>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card filter-item" data-category="hair">
+                    <div class="service-icon">✂</div>
+                    <h3>Classic Haircut</h3>
+                    <p>Potongan rambut klasik dengan hasil rapi dan bersih.</p>
+                    <strong>Rp35.000</strong>
+                    <a href="booking.html" class="text-link">Pesan layanan →</a>
+                </article>
+
+                <article class="service-card filter-item" data-category="hair">
+                    <div class="service-icon">◈</div>
+                    <h3>Hair Styling</h3>
+                    <p>Penataan rambut agar penampilan semakin menarik.</p>
+                    <strong>Rp25.000</strong>
+                    <a href="booking.html" class="text-link">Pesan layanan →</a>
+                </article>
+
+                <article class="service-card filter-item" data-category="face">
+                    <div class="service-icon">✧</div>
+                    <h3>Beard Trim</h3>
+                    <p>Merapikan dan membentuk jenggot sesuai keinginan.</p>
+                    <strong>Rp20.000</strong>
+                    <a href="booking.html" class="text-link">Pesan layanan →</a>
+                </article>
+
+                <article class="service-card filter-item" data-category="care">
+                    <div class="service-icon">◇</div>
+                    <h3>Hair Wash</h3>
+                    <p>Membersihkan rambut dan kulit kepala dengan nyaman.</p>
+                    <strong>Rp15.000</strong>
+                    <a href="booking.html" class="text-link">Pesan layanan →</a>
+                </article>
+
+                <article class="service-card filter-item" data-category="care">
+                    <div class="service-icon">✦</div>
+                    <h3>Hair Treatment</h3>
+                    <p>Perawatan rambut untuk menjaga kesehatan rambut.</p>
+                    <strong>Rp40.000</strong>
+                    <a href="booking.html" class="text-link">Pesan layanan →</a>
+                </article>
+
+                <article class="service-card filter-item" data-category="face">
+                    <div class="service-icon">◉</div>
+                    <h3>Shaving</h3>
+                    <p>Perawatan cukur wajah agar terlihat lebih bersih.</p>
+                    <strong>Rp25.000</strong>
+                    <a href="booking.html" class="text-link">Pesan layanan →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container cta-content">
+            <p class="eyebrow">YOUR STYLE STARTS HERE</p>
+            <h2>Sudah siap tampil berbeda?</h2>
+            <a href="booking.html" class="btn btn-primary">Buat Booking ↗</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">B</span>
+            BARBER<span class="brand-light">SPACE</span>
+        </a>
+        <p>© 2026 BARBERSPACE. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

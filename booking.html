@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | BARBERSPACE</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">B</span>
+            BARBER<span class="brand-light">SPACE</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Buka navigasi">☰</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Beranda</a>
+            <a href="layanan.html">Layanan</a>
+            <a class="active" href="booking.html">Booking</a>
+            <a class="nav-cta" href="booking.html">Booking Sekarang ↗</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div class="container">
+            <p class="eyebrow">BARBERSPACE / APPOINTMENT</p>
+            <h1>Pesan <em>Jadwalmu.</em></h1>
+            <p>Isi formulir berikut untuk membuat jadwal kunjungan.</p>
+        </div>
+    </section>
+
+    <section class="section booking-section">
+        <div class="container booking-grid">
+            <div class="booking-info">
+                <p class="eyebrow">MAKE AN APPOINTMENT</p>
+                <h2>Waktunya tampil lebih percaya diri.</h2>
+                <p>
+                    Pilih layanan dan jadwal yang kamu inginkan.
+                    Isi data dengan benar agar proses booking lebih mudah.
+                </p>
+
+                <div class="info-item">
+                    <strong>Jam Operasional</strong>
+                    <p>Senin – Minggu, 09.00 – 21.00 WIB</p>
+                </div>
+
+                <div class="info-item">
+                    <strong>Lokasi</strong>
+                    <p>BARBERSPACE Classic Barbershop</p>
+                </div>
+            </div>
+
+            <div class="booking-form-card">
+                <h2>Form Booking</h2>
+                <p class="form-subtitle">Lengkapi informasi di bawah ini.</p>
+
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama kamu" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telepon">Nomor Telepon</label>
+                        <input type="tel" id="telepon" placeholder="08xxxxxxxxxx" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="layanan">Pilih Layanan</label>
+                        <select id="layanan" required>
+                            <option value="">-- Pilih layanan --</option>
+                            <option value="Classic Haircut">Classic Haircut - Rp35.000</option>
+                            <option value="Hair Styling">Hair Styling - Rp25.000</option>
+                            <option value="Beard Trim">Beard Trim - Rp20.000</option>
+                            <option value="Hair Wash">Hair Wash - Rp15.000</option>
+                            <option value="Hair Treatment">Hair Treatment - Rp40.000</option>
+                            <option value="Shaving">Shaving - Rp25.000</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tanggal">Tanggal Booking</label>
+                        <input type="date" id="tanggal" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="waktu">Waktu Booking</label>
+                        <select id="waktu" required>
+                            <option value="">-- Pilih waktu --</option>
+                            <option>09.00 WIB</option>
+                            <option>10.00 WIB</option>
+                            <option>11.00 WIB</option>
+                            <option>13.00 WIB</option>
+                            <option>14.00 WIB</option>
+                            <option>15.00 WIB</option>
+                            <option>16.00 WIB</option>
+                            <option>17.00 WIB</option>
+                            <option>18.00 WIB</option>
+                            <option>19.00 WIB</option>
+                            <option>20.00 WIB</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="catatan">Catatan (Opsional)</label>
+                        <textarea id="catatan" rows="3" placeholder="Tulis permintaan khusus kamu"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-dark btn-full">
+                        Kirim Booking
+                    </button>
+
+                    <p id="bookingMessage" class="booking-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">B</span>
+            BARBER<span class="brand-light">SPACE</span>
+        </a>
+        <p>© 2026 BARBERSPACE. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
